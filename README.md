@@ -1,5 +1,7 @@
 # cf-ui-sample
 
+> **Deprecated (2026-12-08).** Moved: this experiment now lives, with its history, in https://github.com/repalash/cf-experiments. This repository is archived.
+
 A teenybase-powered Cloudflare Worker you can deploy **entirely from the Cloudflare dashboard** — no wrangler, no Node, no build step. Download this folder, upload its contents in the dashboard editor, bind a D1 database, done.
 
 You get:
